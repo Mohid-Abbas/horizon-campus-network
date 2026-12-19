@@ -34,7 +34,7 @@ R5 and R10 redistribute routes in both directions. R13 translates residence traf
 
 ## Recorded checks
 
-The screenshots below come from the original lab report. The topology capture shows the device layout during setup. The terminal captures document the connectivity tests.
+The topology diagram was exported directly from Packet Tracer. The terminal captures come from the original lab report.
 
 | Test | Recorded outcome | Evidence |
 | --- | --- | --- |
