@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.zip
+*.bak
+*.pkt~
